@@ -8,7 +8,7 @@ My background includes experience with C#, Java, and C++.
 I contributed the [protected](https://import-linter.readthedocs.io/en/stable/contract_types/protected/) contract type to [import-linter](https://github.com/seddonym/import-linter).
 
 **Developer Setup:**  
-Check out [my configuration setup](https://github.com/abeaufays/shared_config) featuring custom git aliases and productivity tools.
+Check out [my configuration setup](https://github.com/abeaufays/dotfiles) featuring custom git aliases and productivity tools.
 
 <!--
 **abeaufays/abeaufays** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
